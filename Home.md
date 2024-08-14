@@ -49,7 +49,7 @@ We recommend to install these tools by `mamba`, a lightweight and efficient pack
 First, ensure that you have `mamba` installed. Once `mamba` is installed, you can create a new environment and install the required tools:
 
 ```bash
-mamba create --name methylAnalPIPE -c bioconda trim-galore cutadapt multiqc bismark samtools bowtie2
+mamba create --name methylAnalPIPE -c bioconda -c conda-forge trim-galore cutadapt multiqc bismark samtools bowtie2
 ```
 
 Activate the environment:
@@ -137,8 +137,6 @@ For example:
 ```bash
 ...
 # Run bismark mapping
-R1_ext="_val_1.fq.gz"
-R2_ext="_val_2.fq.gz"
 samples=(Chnaive_R6_rep1 Chnaive_R6_rep2 Chprimed_R6_rep1 Chprimed_R6_rep2)
 workDir=/data6/wzy/plantMemory_1800/01methylAnalPIPE
 ...
